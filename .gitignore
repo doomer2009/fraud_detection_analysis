@@ -1,0 +1,40 @@
+# Данные
+data/
+*.csv
+*.pkl
+*.joblib
+*.parquet
+
+# Модели
+models/
+*.pkl
+*.h5
+*.onnx
+
+# Логи и кэш
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Виртуальные окружения
+venv/
+env/
+.env
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Логи
+*.log
